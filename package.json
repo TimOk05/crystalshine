@@ -1,0 +1,20 @@
+{
+  "name": "crystalshine-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "check": "node --check app.js && node --check glass.js && node --check scripts/serve.mjs && node --check tests/site.spec.js",
+    "build": "node scripts/build.mjs",
+    "test": "playwright test",
+    "copycheck": "node scripts/copycheck.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "dictionary-en-gb": "^3.0.0",
+    "nspell": "^2.1.5",
+    "write-good": "^1.0.8"
+  }
+}
