@@ -112,7 +112,7 @@ export function enableGlassScene() {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   let renderer;
   let frame = 0;
-  const duration = 1550;
+  const duration = 3200;
 
   function stop() {
     cancelAnimationFrame(frame);
